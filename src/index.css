@@ -1,0 +1,10 @@
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/base.min.css');
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/components.min.css');
+@import url('https://cdn.jsdelivr.net/npm/tailwindcss@3.4.1/utilities.min.css');
+
+body {
+  margin: 0;
+  background-color: #0f172a; /* Force Dark Background */
+  color: white;
+  font-family: sans-serif;
+}
